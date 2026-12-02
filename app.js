@@ -4,7 +4,7 @@
 const views = {
   home: document.getElementById("view-home"),
   resume: document.getElementById("view-resume"),
-  writing: document.getElementById("view-writing"),
+  // writing: document.getElementById("view-writing"), // hidden for now
 };
 const navLinks = document.querySelectorAll(".nav-link[data-route]");
 
